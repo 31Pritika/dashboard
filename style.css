@@ -1,0 +1,156 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f1f5f9;
+}
+
+
+.container{
+    display:grid;
+    grid-template-columns:240px 1fr 300px;
+    grid-template-rows:80px 1fr;
+    min-height:100vh;
+}
+
+/* SIDEBAR */
+
+.dashboard{
+    grid-column:1/2;
+    grid-row:1/2;
+
+    background:#1e3a8a;
+    color:white;
+
+    display:flex;
+    align-items:center;
+    padding:15px;
+}
+
+.navbar{
+    grid-column:1/2;
+    grid-row:2/3;
+
+    background:#1e40af;
+    color:white;
+
+    padding:15px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+.navbar ul{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.navbar li{
+    list-style:none;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+/* TOP BAR */
+
+.search{
+    grid-column:2/4;
+    grid-row:1/2;
+
+    background:white;
+
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+    padding:15px;
+}
+
+.search input{
+    flex:1;
+    padding:8px;
+    border:1px solid #ccc;
+}
+
+.search button{
+    padding:8px 15px;
+    border:none;
+    background:#1e40af;
+    color:white;
+}
+
+/* MAIN CONTENT */
+
+.content{
+    grid-column:2/3;
+    grid-row:2/3;
+
+    padding:15px;
+}
+
+/* CARDS */
+
+.cards{
+    grid-column:2/3;
+    grid-row:2/4;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+    margin-top:15px;
+}
+
+.cards div{
+    background:white;
+    padding:15px;
+    border:1px solid #ddd;
+}
+
+/* RIGHT SIDE */
+
+.rightcontainer{
+    grid-column:3/4;
+    grid-row:2/3;
+
+    padding:15px;
+
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.announcements,
+.trending{
+    background:white;
+    padding:15px;
+    border:1px solid #ddd;
+}
+
+.announcements div{
+    margin-top:10px;
+    padding-bottom:10px;
+    border-bottom:1px solid #ddd;
+}
+
+.announcements div:last-child{
+    border:none;
+}
+
+/* IMAGES */
+
+img{
+    width:20px;
+}
+```
